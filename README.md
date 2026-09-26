@@ -244,6 +244,9 @@ Platform terminology follows the six-layer stack model (see companion doc):
 | **LangMem** | — | [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | Py | CPU | Py 3.9+, LangGraph required | ~2026-Q1 | MIT |
 | **OpenMemory** | — | [caviraoss/openmemory](https://github.com/caviraoss/openmemory) | Py | CPU | Py 3.9+, MCP-native | ~2025-Q4 ⚠ | ⚠ |
 | **Memori** | — | [memorilabs/memori](https://github.com/memorilabs/memori) | Py | CPU | Py 3.9+, SQL-native | ~2025-Q4 ⚠ | ⚠ |
+| **Hyperconsciousness** | — | [louis030195/hyperconsciousness](https://github.com/louis030195/hyperconsciousness) | Rust | CPU | Rust 1.88 source build; CLI/MCP; encrypted append-only store | Developer alpha | MIT |
+
+> **Hyperconsciousness**: Keyword retrieval and scoped, expiring agent grants. Build this developer alpha from source; plaintext returned to hosted models leaves the local store.
 
 ---
 
